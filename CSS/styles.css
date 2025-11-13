@@ -1,0 +1,142 @@
+/* Shared Styles */
+@font-face {
+  font-family: "Pacifico";
+  src: url("../webfonts/Pacifico-Regular.ttf");
+  src: url("../webfonts/Pacifico-Regular.woff");
+  src: url("../webfonts/Pacifico-Regular.woff2");
+}
+@font-face {
+  font-family: "Righteous";
+  src: url("../webfonts/Righteous-Regular.ttf");
+  src: url("../webfonts/Righteous-Regular.woff");
+  src: url("../webfonts/Righteous-Regular.woff2");
+}
+@font-face {
+  font-family: "PT Sans Caption Bold";
+  src: url("../webfonts/PTSansCaption-Bold.ttf");
+  src: url("../webfonts/PTSans-CaptionBold.woff");
+  src: url("../webfonts/PTSans-CaptionBold.woff2");
+}
+@font-face {
+  font-family: "PT Sans Caption Regular";
+  src: url("../webfonts/PTSansCaption-Regular.ttf");
+  src: url("../webfonts/PTSans-Caption.woff");
+  src: url("../webfonts/PTSans-Caption.woff2");
+}
+@font-face {
+  font-family: "Bree Serif";
+  src: url("../webfonts/BreeSerif-Regular.ttf");
+  src: url("../webfonts/BreeSerif-Regular.woff");
+  src: url("../webfonts/BreeSerif-Regular.woff2");
+}
+body::selection {
+  background-color: #fec260;
+  color: black;
+}
+:root {
+  --title-font: "Pacifico";
+  --heading-font: "Righteous";
+  --main-font-bold: "PT Sans Caption Bold";
+  --main-font-regular: "PT Sans Caption Regular";
+  --prompt-font: "Bree Serif";
+}
+
+/* //////////////////////////////////////////////////// */
+
+#bookmark {
+  background-color: #f7ecde;
+  padding: 3.5rem 0 5rem 0;
+}
+#bookmark h1 {
+  color: #352e28;
+  font-family: var(--title-font), cursive;
+  font-size: 3.125rem;
+}
+#bookmark h1::before {
+  content: "";
+  height: 1rem;
+  width: 24%;
+  background-color: #fec260;
+  position: absolute;
+  bottom: 10%;
+  left: 38%;
+  z-index: -1;
+  transition: all 0.3s;
+}
+#bookmark h1:hover::before {
+  height: 2rem;
+}
+#bookmark main {
+  border-top: 0.15rem #352e28 dotted;
+  border-bottom: 0.15rem #352e28 dotted;
+}
+#bookmark main h2 {
+  background: linear-gradient(to right, #3ca55c, #b5ac49);
+  color: transparent;
+  background-clip: text;
+  font-family: var(--heading-font), cursive;
+  font-size: 1.5625rem;
+}
+#bookmark #formInputs label {
+  color: #352e28;
+  font-family: var(--main-font-bold), sans-serif;
+}
+.form-control:focus {
+  color: var(--bs-body-color);
+  background-color: #ffffff;
+  border-color: #d99c39;
+  outline: 0;
+  box-shadow: 0 0 0 0.25rem #fec26055;
+}
+#bookmark .submit-btn {
+  background-color: #d1512d;
+  transition: all 0.3s;
+  font-family: var(--main-font-regular), sans-serif;
+}
+#bookmark .submit-btn:hover {
+  background-color: #bb4120;
+}
+#bookmark table tr th {
+  font-family: var(--main-font-bold), sans-serif;
+}
+#bookmark table tr td {
+  font-family: var(--main-font-regular), sans-serif;
+}
+#bookmark table tr th,
+#bookmark table tr td {
+  border-bottom: 1px solid #dee2e6;
+  padding: 0.5rem;
+}
+#bookmark #visitBtn {
+  background-color: #9eb23b;
+  transition: all 0.3s;
+}
+#bookmark #visitBtn:hover {
+  background-color: #8a9e23;
+}
+#bookmark #deleteBtn {
+  background-color: #eb1d36;
+  transition: all 0.3s;
+}
+#bookmark #deleteBtn:hover {
+  background-color: #d30820;
+}
+.inValidUrlLayer {
+  background-color: #00000080;
+  position: relative;
+  z-index: 1;
+}
+.inValidUrlLayer .inValidUrlPrompt {
+  width: 35%;
+}
+.inValidUrlLayer .inValidUrlPrompt header .btn i {
+  font-size: 1.75rem;
+}
+.inValidUrlPrompt h3 {
+  font-family: var(--prompt-font), serif;
+  font-size: 1.3125rem;
+}
+.inValidUrlPrompt p {
+  font-family: var(--main-font-regular), sans-serif;
+  font-size: 1.125rem;
+}

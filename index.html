@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookmark</title>
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <link rel="stylesheet" href="CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="CSS/styles.css" />
+  </head>
+  <body>
+    <section id="bookmark" class="">
+      <div class="container">
+        <header>
+          <h1 class="text-center fst-normal fw-medium position-relative z-1">
+            Bookmarker
+          </h1>
+        </header>
+        <main class="mt-5 mb-4">
+          <h2 class="fst-normal fw-medium text-center py-4">
+            <i class="fa-solid fa-bookmark"></i> Bookmark your favorite sites
+            <i class="fa-solid fa-bookmark"></i>
+          </h2>
+          <div id="formInputs">
+            <div class="mb-3">
+              <label for="siteName" class="fst-normal fw-bold"
+                ><i class="fa-solid fa-book-bookmark"></i> Site Name</label
+              >
+              <input
+                oninput="validateInputs(this)"
+                id="siteName"
+                type="text"
+                class="form-control my-2"
+                placeholder="Bookmark Name"
+              />
+            </div>
+            <div class="mb-3">
+              <label for="siteUrl" class="fst-normal fw-bold"
+                ><i class="fa-solid fa-link"></i> Site URL</label
+              >
+              <input
+                oninput="validateInputs(this)"
+                id="siteUrl"
+                type="text"
+                class="form-control my-2"
+                placeholder="Website URL"
+              />
+            </div>
+            <button
+              onclick="addWebsite()"
+              type="submit"
+              class="submit-btn border-0 rounded-2 px-5 py-2 text-white d-block mx-auto my-4"
+            >
+              Submit
+            </button>
+          </div>
+        </main>
+        <footer>
+          <table class="bg-white w-100 text-center">
+            <thead>
+              <tr>
+                <th class="fw-bold">Index</th>
+                <th class="fw-bold">Website Name</th>
+                <th class="fw-bold">Visit</th>
+                <th class="fw-bold">Delete</th>
+              </tr>
+            </thead>
+            <tbody id="sites"></tbody>
+          </table>
+        </footer>
+        <div
+          class="inValidUrlLayer d-none justify-content-center align-items-center position-absolute top-0 bottom-0 start-0 end-0"
+        >
+          <div class="inValidUrlPrompt bg-white rounded-2 py-3 px-3">
+            <header
+              class="d-flex justify-content-between align-items-center py-3"
+            >
+              <div class="dots">
+                <i class="fa-solid fa-circle text-danger text-opacity-75"></i>
+                <i class="fa-solid fa-circle text-warning text-opacity-75"></i>
+                <i class="fa-solid fa-circle text-success text-opacity-75"></i>
+              </div>
+              <div class="btn close">
+                <i class="fa-solid fa-close text-dark"></i>
+              </div>
+            </header>
+            <h3 class="py-2">
+              Site Name or Url is not valid, Please follow the rules below :
+            </h3>
+            <p>
+              <i class="fa-regular fa-circle-right text-danger"></i> Site name
+              must contain at least 3 characters
+            </p>
+            <p>
+              <i class="fa-regular fa-circle-right text-danger"></i> Site URL
+              must be a valid one
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/index.js"></script>
+  </body>
+</html>
